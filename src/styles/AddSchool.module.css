@@ -1,0 +1,60 @@
+.container {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 200px;
+}
+
+.head {
+  text-align: center;
+  text-decoration: dotted;
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.formGroup input {
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.submitButton {
+  padding: 10px;
+  background-color: #0070f3;
+  color: white;
+  border: indigo;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.submitButton:hover {
+  background-color: darkblue;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 10px;
+  }
+  .formGroup input {
+    font-size: 14px;
+  }
+  .submitButton {
+    font-size: 14px;
+  }
+}
